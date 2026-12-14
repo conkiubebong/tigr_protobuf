@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-binformat-0.2.0` first, then `tigr-protobuf` with `daomai install tigr-protobuf`, and import `tigr_protobuf`. Depends on `tigr-binformat` v0.2.0. Verified on Windows x64 and Linux x64. See the [README example](README.md#example).
+Install `tigr-binformat-0.2.0` first, then `tigr-protobuf` with `daomai install tigr-protobuf`, and import `tigr_protobuf`. Depends on `tigr-binformat` v0.2.0. Verified on Windows x64 and Linux x64. See the [user documentation](docs/README.md).
 
 | Task | Public API | Source |
 | --- | --- | --- |
@@ -15,6 +15,8 @@ Install `tigr-binformat-0.2.0` first, then `tigr-protobuf` with `daomai install 
 
 ## Source ownership
 
+- `protobuf/__init__.tg`: main import, re-exports `tigr_protobuf`
+- `protobuf/docs/`: user documentation
 - `tigr_protobuf/__init__.tg`: public re-exports
 - `tigr_protobuf/_wire.tg`: writers, `PbReader`, error codes
 - `tigr_protobuf/_message.tg`: `PbMessage`, accessors, builders
