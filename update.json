@@ -1,7 +1,7 @@
 {
   "name": "tigr_protobuf",
   "description": "Protocol Buffers wire format over byte lists: varints, groups, packed fields, unknown-field preservation, schema-light messages and strict limits.",
-  "latest": "v0.2.0",
+  "latest": "v0.3.0",
   "versions": {
     "v0.1.2": {
       "url": "https://github.com/conkiubebong/tigr-protobuf/releases/download/v0.1.2/tigr-protobuf-v0.1.2.zip",
@@ -16,6 +16,14 @@
       "dependencies": {
         "tigr-binformat": "v0.2.0"
       }
+    },
+    "v0.3.0": {
+      "url": "https://github.com/conkiubebong/tigr_protobuf/releases/download/v0.3.0/tigr_protobuf-v0.3.0.zip",
+      "sha256": "f1a33d996426c2afa7325866145666ab9e3c5fe073f3091441b31ccb3b7be4af",
+      "date": "2026-12-15",
+      "dependencies": {
+        "tigr_binformat": "v0.3.0"
+      }
     }
   },
   "imports": [
@@ -23,7 +31,6 @@
     "tigr_protobuf"
   ],
   "verified_targets": [
-    "windows-x64",
-    "linux-x64"
+    "windows-x64"
   ]
 }
