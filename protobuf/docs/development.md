@@ -13,11 +13,11 @@ The 0.1 module worked on `str`, had no negative numbers and found fields by scan
 
 ## Tests
 
-Run from the repository root, with `tigr-binformat` checked out beside it.
+Run from the repository root, with `tigr_binformat` checked out beside it.
 
 ```sh
-daomai run --path . --path ../tigr-binformat tests/test_protobuf.tg       # known answers, 94 checks
-daomai run --path . --path ../tigr-binformat tests/protobuf_probe.tg      # 0.1 string API
+daomai run --path . --path ../tigr_binformat tests/test_protobuf.tg       # known answers, 94 checks
+daomai run --path . --path ../tigr_binformat tests/protobuf_probe.tg      # 0.1 string API
 powershell -NoProfile -ExecutionPolicy Bypass -File tests/diff/run_diff.ps1   # differential
 ```
 
@@ -40,7 +40,7 @@ The differential run needs Rust and Go; the environment variables that locate th
 | packed `uint64` decode, 100 000 values (332 KB), via `pb_get_repeated_varints` | about 88 MB/s (26 M values/s) |
 
 ```sh
-daomai build tests/bench_protobuf.tg --path . --path ../tigr-binformat --release -o bench
+daomai build tests/bench_protobuf.tg --path . --path ../tigr_binformat --release -o bench
 ./bench 100 decode    # validate | decode | encode | packed
 ```
 

@@ -1,4 +1,4 @@
-# tigr-protobuf documentation
+# tigr_protobuf documentation
 
 | Page | Read it to |
 |---|---|

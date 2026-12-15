@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-binformat-0.2.0` first, then `tigr-protobuf` with `daomai install tigr-protobuf`, and import `tigr_protobuf`. Depends on `tigr-binformat` v0.2.0. Verified on Windows x64 and Linux x64. See the [user documentation](docs/README.md).
+Install `tigr-binformat-0.2.0` first, then `tigr_protobuf` with `daomai install tigr_protobuf`, and import `tigr_protobuf`. Depends on `tigr_binformat` v0.2.0. Verified on Windows x64 and Linux x64. See the [user documentation](docs/README.md).
 
 | Task | Public API | Source |
 | --- | --- | --- |
@@ -26,5 +26,5 @@ Install `tigr-binformat-0.2.0` first, then `tigr-protobuf` with `daomai install 
 
 ## Dependencies
 
-- `tigr-binformat` v0.2.0: `tigr_protobuf/_wire.tg` and `tigr_protobuf/_message.tg` import `tigr_binformat` (UTF-8 validation and encoding, little-endian integer helpers, 64-bit pattern helpers, hexadecimal and unsigned text).
+- `tigr_binformat` v0.2.0: `tigr_protobuf/_wire.tg` and `tigr_protobuf/_message.tg` import `tigr_binformat` (UTF-8 validation and encoding, little-endian integer helpers, 64-bit pattern helpers, hexadecimal and unsigned text).
 - Release of 0.1.x had no dependencies; `_legacy.tg` still has none.

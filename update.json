@@ -1,5 +1,5 @@
 {
-  "name": "tigr-protobuf",
+  "name": "tigr_protobuf",
   "description": "Protocol Buffers wire format over byte lists: varints, groups, packed fields, unknown-field preservation, schema-light messages and strict limits.",
   "latest": "v0.2.0",
   "versions": {
@@ -19,6 +19,7 @@
     }
   },
   "imports": [
+    "protobuf",
     "tigr_protobuf"
   ],
   "verified_targets": [

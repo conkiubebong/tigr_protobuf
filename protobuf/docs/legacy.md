@@ -2,7 +2,7 @@
 
 Version 0.2.0 made byte lists the main API. Nothing was removed: the six string functions of 0.1 are unchanged and still exported. They keep their limits: a string holds one byte per character, there are no negative numbers, and lookups return the first match only. New code should use [messages](messages.md) or the [wire level](wire.md).
 
-The module became a package in 0.2.0 and depends on `tigr-binformat` v0.2.0. The import name `tigr_protobuf` did not change.
+The module became a package in 0.2.0 and depends on `tigr_binformat` v0.2.0. The import name `tigr_protobuf` did not change.
 
 | Function | Behavior |
 |---|---|

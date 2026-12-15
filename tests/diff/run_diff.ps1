@@ -1,20 +1,20 @@
-﻿# Differential test of tigr-protobuf against Rust prost and Go google.golang.org/protobuf.
+﻿# Differential test of tigr_protobuf against Rust prost and Go google.golang.org/protobuf.
 #
 #   powershell -NoProfile -ExecutionPolicy Bypass -File tests\diff\run_diff.ps1
 #
 # Steps: gen.tg writes work\cases.txt, raw.txt, utf8.txt; diff_rs (prost) and the Go program encode and
 # decode the same cases and decide accept/reject on the raw inputs; check.tg compares everything with
-# tigr-protobuf and prints SUMMARY lines. Exit status is 1 if a category other than the informational
+# tigr_protobuf and prints SUMMARY lines. Exit status is 1 if a category other than the informational
 # `*-deepgroups` ones has a mismatch.
 #
 # Environment overrides (defaults are this workspace's layout):
 #   DAOMAI            path of daomai (default: daomai on PATH, else the v0.2.4 release payload)
-#   TIGR_BINFORMAT    folder of the tigr-binformat checkout (default: ..\tigr-binformat beside this repository)
+#   TIGR_BINFORMAT    folder of the tigr_binformat checkout (default: ..\tigr_binformat beside this repository)
 #   RUSTUP_HOME, CARGO_HOME, CARGO   Rust toolchain; MINGW_BIN  folder with gcc for the windows-gnu target
 $ErrorActionPreference = 'Stop'
 $here = $PSScriptRoot
 $repo = (Resolve-Path (Join-Path $here '..\..')).Path
-$binformat = if ($env:TIGR_BINFORMAT) { $env:TIGR_BINFORMAT } else { (Resolve-Path (Join-Path $repo '..\tigr-binformat')).Path }
+$binformat = if ($env:TIGR_BINFORMAT) { $env:TIGR_BINFORMAT } else { (Resolve-Path (Join-Path $repo '..\tigr_binformat')).Path }
 $daomai = $env:DAOMAI
 if (-not $daomai) {
     $cmd = Get-Command daomai -ErrorAction SilentlyContinue

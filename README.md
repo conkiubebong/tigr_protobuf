@@ -1,4 +1,4 @@
-# tigr-protobuf
+# tigr_protobuf
 
 Protocol Buffers wire format for Tigr over byte lists (`list[int]`, each element 0..255): varints, ZigZag, fixed32 and fixed64, length-delimited and packed fields, groups, unknown-field preservation, a schema-light message API and strict limits. There is no `.proto` compiler. Tested on Windows x64 and Linux x64.
 
@@ -6,7 +6,7 @@ Protocol Buffers wire format for Tigr over byte lists (`list[int]`, each element
 
 ```
 daomai install tigr-binformat-0.2.0
-daomai install tigr-protobuf
+daomai install tigr_protobuf
 ```
 
 Installing does not pull dependencies, hence the first line.

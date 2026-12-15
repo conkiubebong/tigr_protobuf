@@ -4,10 +4,10 @@
 
 ```
 daomai install tigr-binformat-0.2.0
-daomai install tigr-protobuf
+daomai install tigr_protobuf
 ```
 
-`tigr-protobuf` depends on `tigr-binformat` v0.2.0, and installing does not pull dependencies. Then run your program with `daomai run app.tg`.
+`tigr_protobuf` depends on `tigr_binformat` v0.2.0, and installing does not pull dependencies. Then run your program with `daomai run app.tg`.
 
 Import `tigr_protobuf`. The name `protobuf` gives the same API; it is not in release v0.2.0 and comes with the next one.
 
