@@ -1,6 +1,6 @@
-﻿"""Differential test generator for tigr-protobuf.
+﻿"""Differential test generator for tigr_protobuf.
 
-Run:  daomai run --path <tigr-protobuf> --path <tigr-binformat> gen.tg <workdir>
+Run:  daomai run --path <tigr_protobuf> --path <tigr_binformat> gen.tg <workdir>
 
 Writes into <workdir>:
   cases.txt       SPEC<TAB>TIGR_HEX            typed `Everything` messages (see README in run_diff.ps1)

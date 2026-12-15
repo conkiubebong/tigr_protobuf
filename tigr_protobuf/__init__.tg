@@ -1,4 +1,4 @@
-﻿"""tigr-protobuf: Protocol Buffers wire format over byte lists, a schema-light message API, and the 0.1 string helpers."""
+﻿"""tigr_protobuf: Protocol Buffers wire format over byte lists, a schema-light message API, and the 0.1 string helpers."""
 
 from ._wire import WIRE_VARINT, WIRE_I64, WIRE_LEN, WIRE_SGROUP, WIRE_EGROUP, WIRE_I32, MAX_FIELD_NUMBER, DEFAULT_MAX_DEPTH
 from ._wire import ERR_OK, ERR_TRUNCATED, ERR_VARINT, ERR_WIRE_TYPE, ERR_FIELD_NUMBER, ERR_LENGTH, ERR_GROUP, ERR_DEPTH, ERR_UTF8, ERR_LIMIT, ERR_TYPE

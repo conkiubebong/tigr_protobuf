@@ -1,4 +1,4 @@
-﻿# Differential test of tigr_protobuf against Rust prost and Go google.golang.org/protobuf.
+# Differential test of tigr_protobuf against Rust prost and Go google.golang.org/protobuf.
 #
 #   powershell -NoProfile -ExecutionPolicy Bypass -File tests\diff\run_diff.ps1
 #
@@ -18,7 +18,7 @@ $binformat = if ($env:TIGR_BINFORMAT) { $env:TIGR_BINFORMAT } else { (Resolve-Pa
 $daomai = $env:DAOMAI
 if (-not $daomai) {
     $cmd = Get-Command daomai -ErrorAction SilentlyContinue
-    if ($cmd) { $daomai = $cmd.Source } else { $daomai = 'e:\github\Tigr\work\release\v0.2.4\payload\daomai.exe' }
+    if ($cmd) { $daomai = $cmd.Source } else { $daomai = 'daomai' }
 }
 if (-not $env:RUSTUP_HOME) { $env:RUSTUP_HOME = 'e:\github\Tigr\work\rust\rustup' }
 if (-not $env:CARGO_HOME) { $env:CARGO_HOME = 'e:\github\Tigr\work\rust\cargo' }

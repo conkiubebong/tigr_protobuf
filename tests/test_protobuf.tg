@@ -1,5 +1,5 @@
-﻿# Known-answer tests for tigr-protobuf. Run from the repository root:
-#   daomai run --path . --path ../tigr-binformat tests/test_protobuf.tg
+﻿# Known-answer tests for tigr_protobuf. Run from the repository root:
+#   daomai run --path . --path ../tigr_binformat tests/test_protobuf.tg
 import sys
 import tigr_protobuf as pb
 import tigr_binformat as bf
@@ -222,6 +222,6 @@ t.eq_int("legacy first_varint", pb.first_varint(lm, 1), 150)
 t.eq_str("legacy first_text", pb.first_text(lm, 2), "tigr")
 t.eq_int("legacy decode_varint", pb.decode_varint(chr(172) + chr(2))[0], 300)
 
-print("tigr-protobuf: passed=" + str(t.passed) + " failed=" + str(t.failed))
+print("tigr_protobuf: passed=" + str(t.passed) + " failed=" + str(t.failed))
 if t.failed != 0:
     sys.exit(1)

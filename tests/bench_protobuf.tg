@@ -1,5 +1,5 @@
 ﻿# Throughput benchmark. Build and run:
-#   daomai build tests/bench_protobuf.tg --path . --path ../tigr-binformat --release -o bench
+#   daomai build tests/bench_protobuf.tg --path . --path ../tigr_binformat --release -o bench
 #   ./bench 100 validate|decode|encode|packed      (prints bytes processed; MB/s = bytes / seconds)
 import sys
 import tigr_protobuf as pb

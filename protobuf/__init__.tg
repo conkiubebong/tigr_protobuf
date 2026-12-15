@@ -1,4 +1,4 @@
-"""protobuf: the main import of tigr-protobuf, the Protocol Buffers wire format over byte lists.
+"""protobuf: the main import of tigr_protobuf, the Protocol Buffers wire format over byte lists.
 
 Re-exports the public API of `tigr_protobuf`; both names give the same functions. See docs/README.md."""
 

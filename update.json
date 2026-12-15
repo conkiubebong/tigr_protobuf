@@ -1,6 +1,10 @@
 {
   "name": "tigr_protobuf",
   "description": "Protocol Buffers wire format over byte lists: varints, groups, packed fields, unknown-field preservation, schema-light messages and strict limits.",
+  "summary": "Protocol Buffers wire format over byte lists: varints, ZigZag, fixed, length-delimited, packed fields, groups, unknown-field preservation, strict limits.",
+  "domain": "data-formats",
+  "use_when": "Use it to encode or decode protobuf messages without generated code; it has no .proto compiler. Needs tigr_binformat.",
+  "keywords": ["protobuf", "protocol buffers", "varint", "zigzag", "wire format", "packed", "serialization"],
   "latest": "v0.3.0",
   "versions": {
     "v0.1.2": {

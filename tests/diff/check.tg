@@ -1,6 +1,6 @@
-﻿"""Compare tigr-protobuf with prost (Rust) and google.golang.org/protobuf (Go).
+﻿"""Compare tigr_protobuf with prost (Rust) and google.golang.org/protobuf (Go).
 
-Run:  daomai run --path <tigr-protobuf> --path <tigr-binformat> check.tg <workdir>
+Run:  daomai run --path <tigr_protobuf> --path <tigr_binformat> check.tg <workdir>
 
 Inputs in <workdir> (see gen.tg): cases.txt, raw.txt, raw_labels.txt, utf8.txt, and the library outputs
 rs_cases.txt go_cases.txt rs_raw.txt go_raw.txt rs_utf8.txt go_utf8.txt. Prints every disagreement
